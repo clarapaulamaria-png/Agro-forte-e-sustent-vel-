@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concurso Agrinho 2026</title>
+    <style>
+        /* --- Cores em tons pastéis --- */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #F0F8F5; /* verde claro pastel */
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #A7D7A9; /* verde pastel */
+            padding: 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #3E6B3F;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header h2 {
+            color: #F4A261; /* laranja pastel */
+            font-size: 1.2rem;
+            font-weight: normal;
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .historinha {
+            background-color: #FFF5BA; /* amarelo pastel */
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .destaque {
+            background-color: #F4A261;
+            color: #fff;
+            font-weight: bold;
+            padding: 0.5rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+            display: inline-block;
+        }
+
+        .quiz-section {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        button {
+            background-color: #A7D7A9;
+            color: #333;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #81C784;
+            color: #fff;
+        }
+
+        /* Estilo para interação do usuário */
+        .greeting {
+            margin-top: 1rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+
+        input {
+            padding: 0.5rem;
+            margin-bottom: 1rem;
+            width: 100%;
+            max-width: 300px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</h1>
+        <h2>A inteligência artificial no agro e seus benefícios como nas plantações</h2>
+    </header>
+
+    <main>
+        <!-- Interação com usuário -->
+        <div>
+            <label for="nomeUsuario">Digite seu nome para uma saudação especial:</label>
+            <input type="text" id="nomeUsuario" placeholder="Seu nome aqui">
+            <button id="btnSaudacao">Saudar!</button>
+            <div class="greeting" id="saudacao"></div>
+        </div>
+
+        <!-- Historinha do Agrinho -->
+        <div class="historinha" id="historinha">
+            <p>Olá! Eu sou o Agrinho e vou contar para vocês como a minha fazenda usa a tecnologia para cuidar das plantas. Aqui na fazenda, drones e sensores de imagem equipados com inteligência artificial percorrem nossas plantações todos os dias. Eles conseguem identificar doenças ou pragas nas folhas antes que se espalhem, permitindo que façamos intervenções rápidas e eficientes.</p>
+            <p>Os drones são feitos de materiais leves e resistentes, como fibra de carbono e plásticos especiais. Eles têm sensores que captam imagens detalhadas das folhas e algoritmos que analisam essas imagens em tempo real. Com isso, conseguimos proteger melhor nossas plantas e garantir uma produção saudável.</p>
+            <p class="destaque" id="falaAgrinho">Resumo do Agrinho: "Com drones e IA, podemos cuidar da fazenda de forma eficiente e sustentável, prevenindo problemas antes que eles se espalhem!"</p>
+        </div>
+
+        <!-- Convite para o quiz -->
+        <div class="quiz-section">
+            <p>Agora que você conheceu a fazenda do Agrinho, teste seus conhecimentos no quiz!</p>
+            <button id="btnQuiz">Jogar Quiz</button>
+        </div>
+    </main>
+
+    <script>
+        // --- Saudação personalizada ---
+        const btnSaudacao = document.getElementById('btnSaudacao');
+        const inputNome = document.getElementById('nomeUsuario');
+        const saudacaoDiv = document.getElementById('saudacao');
+
+        btnSaudacao.addEventListener('click', () => {
+            const nome = inputNome.value.trim();
+            if(nome) {
+                saudacaoDiv.textContent = `Olá, ${nome}! Bem-vindo ao site do Concurso Agrinho 2026!`;
+            } else {
+                saudacaoDiv.textContent = `Olá! Bem-vindo ao site do Concurso Agrinho 2026!`;
+            }
+        });
+
+        // --- Botão que leva ao quiz ---
+        const btnQuiz = document.getElementById('btnQuiz');
+        btnQuiz.addEventListener('click', () => {
+            window.open('https://wayground.com/join?gc=09160969', '_blank');
+        });
+
+        // --- Exemplo de manipulação do DOM: trocar o texto da historinha após 10 segundos ---
+        setTimeout(() => {
+            const historinhaDiv = document.getElementById('historinha');
+            historinhaDiv.innerHTML += '<p><em>Dica do Agrinho: observe sempre suas plantas e use a tecnologia a seu favor!</em></p>';
+        }, 10000);
+    </script>
+</body>
+</html>
